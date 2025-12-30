@@ -4,7 +4,7 @@ import { DataForm } from './components/DataForm';
 import { UserGuide } from './components/UserGuide';
 import { useDocxProcessor } from './hooks/useDocxProcessor';
 import { useDataParser } from './hooks/useDataParser';
-import { Download, RefreshCw, Sparkles, HelpCircle } from 'lucide-react';
+import { Download, RefreshCw, HelpCircle } from 'lucide-react';
 
 function App() {
   const [isGuideOpen, setIsGuideOpen] = useState(false);
