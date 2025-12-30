@@ -1,0 +1,6 @@
+candidateName: 李明
+position: 高级前端工程师
+department: 研发部
+startDate: 2024年3月1日
+salary: 25,000
+manager: 王强

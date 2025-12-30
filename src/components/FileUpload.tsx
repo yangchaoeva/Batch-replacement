@@ -7,7 +7,7 @@ interface FileUploadProps {
   selectedFile: File | null;
   onClear: () => void;
   accept: Record<string, string[]>;
-  label: string;
+  label: React.ReactNode;
 }
 
 export const FileUpload: React.FC<FileUploadProps> = ({ 

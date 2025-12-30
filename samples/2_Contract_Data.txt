@@ -1,0 +1,6 @@
+partyA: 甲骨文科技有限公司
+partyB: 云端创新工作室
+project: 企业级SaaS平台开发
+amount: 500,000
+deadline: 2024年12月31日
+signDate: 2024年1月15日

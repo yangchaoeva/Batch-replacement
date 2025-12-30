@@ -34,14 +34,17 @@ export const DataForm: React.FC<DataFormProps> = ({
       <div className="p-6 border-b border-white/20 flex justify-between items-center bg-white/10 backdrop-blur-md">
         <h3 className="font-bold text-slate-700 flex items-center gap-2">
           <Edit3 className="w-5 h-5 text-indigo-500" />
-          填写替换内容
+          <div className="flex flex-col">
+            <span className="leading-tight">填写替换内容</span>
+            <span className="text-[10px] text-slate-400 font-normal uppercase tracking-wider">Fill Content</span>
+          </div>
         </h3>
         <button 
           onClick={onClearAll}
           className="text-sm text-rose-500 hover:text-rose-600 flex items-center gap-1.5 px-3 py-1.5 hover:bg-rose-50/50 rounded-lg transition-all duration-200"
         >
           <Trash2 className="w-4 h-4" />
-          清空内容
+          <span>清空 / Clear</span>
         </button>
       </div>
       <div className="p-6 grid gap-6 max-h-[600px] overflow-y-auto custom-scrollbar">
